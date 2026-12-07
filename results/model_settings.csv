@@ -1,0 +1,369 @@
+model,family,horizon,tuning_origin,settings
+Random walk,Benchmark,1,2018-12,
+Seasonal benchmark,Benchmark,1,2018-12,
+AR (direct),Benchmark,1,2018-12,h=1: p=1; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,1,2018-12,
+UCSV,Benchmark,1,2018-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,1,2018-12,"order=(2, 1, 2)"
+SARIMA,Statistical,1,2018-12,"order=(1, 1, 2), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,1,2018-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,1,2018-12,"order=(1, 1, 2), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,1,2018-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'repo_rate']"
+Ridge,ML,1,2018-12,h=1: {'alpha': 1000.0}
+LASSO,ML,1,2018-12,h=1: {'alpha': 0.3}
+Random Forest,ML,1,2018-12,"h=1: {'max_depth': 6, 'min_samples_leaf': 2, 'max_features': 1.0}"
+XGBoost,ML,1,2018-12,"h=1: {'max_depth': 2, 'learning_rate': 0.03, 'n_estimators': 100}"
+LSTM,ML,1,2018-12,"h=1: {'hidden': 32, 'window': 6}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,1,2018-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,1,2019-12,
+Seasonal benchmark,Benchmark,1,2019-12,
+AR (direct),Benchmark,1,2019-12,h=1: p=1; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,1,2019-12,
+UCSV,Benchmark,1,2019-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,1,2019-12,"order=(2, 1, 2)"
+SARIMA,Statistical,1,2019-12,"order=(1, 1, 0), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,1,2019-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,1,2019-12,"order=(1, 1, 0), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,1,2019-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,1,2019-12,h=1: {'alpha': 100.0}
+LASSO,ML,1,2019-12,h=1: {'alpha': 0.1}
+Random Forest,ML,1,2019-12,"h=1: {'max_depth': 6, 'min_samples_leaf': 5, 'max_features': 1.0}"
+XGBoost,ML,1,2019-12,"h=1: {'max_depth': 1, 'learning_rate': 0.03, 'n_estimators': 100}"
+LSTM,ML,1,2019-12,"h=1: {'hidden': 32, 'window': 6}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,1,2019-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,1,2020-12,
+Seasonal benchmark,Benchmark,1,2020-12,
+AR (direct),Benchmark,1,2020-12,h=1: p=1; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,1,2020-12,
+UCSV,Benchmark,1,2020-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,1,2020-12,"order=(0, 1, 1)"
+SARIMA,Statistical,1,2020-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,1,2020-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,1,2020-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,1,2020-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,1,2020-12,h=1: {'alpha': 100.0}
+LASSO,ML,1,2020-12,h=1: {'alpha': 0.1}
+Random Forest,ML,1,2020-12,"h=1: {'max_depth': 3, 'min_samples_leaf': 5, 'max_features': 1.0}"
+XGBoost,ML,1,2020-12,"h=1: {'max_depth': 1, 'learning_rate': 0.1, 'n_estimators': 100}"
+LSTM,ML,1,2020-12,"h=1: {'hidden': 32, 'window': 6}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,1,2020-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,1,2021-12,
+Seasonal benchmark,Benchmark,1,2021-12,
+AR (direct),Benchmark,1,2021-12,h=1: p=12; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,1,2021-12,
+UCSV,Benchmark,1,2021-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,1,2021-12,"order=(2, 1, 0)"
+SARIMA,Statistical,1,2021-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,1,2021-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,1,2021-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,1,2021-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'iip_growth', 'repo_rate']"
+Ridge,ML,1,2021-12,h=1: {'alpha': 1000.0}
+LASSO,ML,1,2021-12,h=1: {'alpha': 0.1}
+Random Forest,ML,1,2021-12,"h=1: {'max_depth': 6, 'min_samples_leaf': 2, 'max_features': 1.0}"
+XGBoost,ML,1,2021-12,"h=1: {'max_depth': 2, 'learning_rate': 0.1, 'n_estimators': 100}"
+LSTM,ML,1,2021-12,"h=1: {'hidden': 32, 'window': 6}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,1,2021-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,1,2022-12,
+Seasonal benchmark,Benchmark,1,2022-12,
+AR (direct),Benchmark,1,2022-12,h=1: p=12; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,1,2022-12,
+UCSV,Benchmark,1,2022-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,1,2022-12,"order=(3, 1, 3)"
+SARIMA,Statistical,1,2022-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,1,2022-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,1,2022-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,1,2022-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,1,2022-12,h=1: {'alpha': 100.0}
+LASSO,ML,1,2022-12,h=1: {'alpha': 0.1}
+Random Forest,ML,1,2022-12,"h=1: {'max_depth': 3, 'min_samples_leaf': 5, 'max_features': 1.0}"
+XGBoost,ML,1,2022-12,"h=1: {'max_depth': 2, 'learning_rate': 0.03, 'n_estimators': 100}"
+LSTM,ML,1,2022-12,"h=1: {'hidden': 32, 'window': 6}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,1,2022-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,1,2023-12,
+Seasonal benchmark,Benchmark,1,2023-12,
+AR (direct),Benchmark,1,2023-12,h=1: p=12; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,1,2023-12,
+UCSV,Benchmark,1,2023-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,1,2023-12,"order=(2, 1, 3)"
+SARIMA,Statistical,1,2023-12,"order=(2, 1, 0), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,1,2023-12,"order=(2, 0, 0), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,1,2023-12,"order=(2, 1, 0), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,1,2023-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,1,2023-12,h=1: {'alpha': 1000.0}
+LASSO,ML,1,2023-12,h=1: {'alpha': 0.1}
+Random Forest,ML,1,2023-12,"h=1: {'max_depth': None, 'min_samples_leaf': 5, 'max_features': 1.0}"
+XGBoost,ML,1,2023-12,"h=1: {'max_depth': 3, 'learning_rate': 0.03, 'n_estimators': 100}"
+LSTM,ML,1,2023-12,"h=1: {'hidden': 32, 'window': 6}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,1,2023-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,1,2024-12,
+Seasonal benchmark,Benchmark,1,2024-12,
+AR (direct),Benchmark,1,2024-12,h=1: p=12; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,1,2024-12,
+UCSV,Benchmark,1,2024-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,1,2024-12,"order=(2, 1, 0)"
+SARIMA,Statistical,1,2024-12,"order=(2, 1, 0), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,1,2024-12,"order=(2, 0, 0), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,1,2024-12,"order=(2, 1, 0), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,1,2024-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,1,2024-12,h=1: {'alpha': 100.0}
+LASSO,ML,1,2024-12,h=1: {'alpha': 0.1}
+Random Forest,ML,1,2024-12,"h=1: {'max_depth': None, 'min_samples_leaf': 2, 'max_features': 1.0}"
+XGBoost,ML,1,2024-12,"h=1: {'max_depth': 1, 'learning_rate': 0.1, 'n_estimators': 100}"
+LSTM,ML,1,2024-12,"h=1: {'hidden': 32, 'window': 6}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,1,2024-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,3,2018-10,
+Seasonal benchmark,Benchmark,3,2018-10,
+AR (direct),Benchmark,3,2018-10,h=1: p=1; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,3,2018-10,
+UCSV,Benchmark,3,2018-10,"gamma=0.2, particles=2000"
+ARIMA,Statistical,3,2018-10,"order=(2, 1, 2)"
+SARIMA,Statistical,3,2018-10,"order=(1, 1, 2), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,3,2018-10,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,3,2018-10,"order=(1, 1, 2), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,3,2018-10,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'repo_rate']"
+Ridge,ML,3,2018-10,h=3: {'alpha': 100.0}
+LASSO,ML,3,2018-10,h=3: {'alpha': 0.3}
+Random Forest,ML,3,2018-10,"h=3: {'max_depth': None, 'min_samples_leaf': 2, 'max_features': 0.33}"
+XGBoost,ML,3,2018-10,"h=3: {'max_depth': 3, 'learning_rate': 0.03, 'n_estimators': 100}"
+LSTM,ML,3,2018-10,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 6}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,3,2018-10,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,3,2018-12,
+Seasonal benchmark,Benchmark,3,2018-12,
+AR (direct),Benchmark,3,2018-12,h=1: p=1; h=3: p=12; h=6: p=1
+Atkeson-Ohanian,Benchmark,3,2018-12,
+UCSV,Benchmark,3,2018-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,3,2018-12,"order=(2, 1, 2)"
+SARIMA,Statistical,3,2018-12,"order=(1, 1, 2), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,3,2018-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,3,2018-12,"order=(1, 1, 2), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,3,2018-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'repo_rate']"
+Ridge,ML,3,2018-12,h=3: {'alpha': 100.0}
+LASSO,ML,3,2018-12,h=3: {'alpha': 0.3}
+Random Forest,ML,3,2018-12,"h=3: {'max_depth': None, 'min_samples_leaf': 2, 'max_features': 0.33}"
+XGBoost,ML,3,2018-12,"h=3: {'max_depth': 1, 'learning_rate': 0.03, 'n_estimators': 300}"
+LSTM,ML,3,2018-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 6}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,3,2018-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,3,2019-12,
+Seasonal benchmark,Benchmark,3,2019-12,
+AR (direct),Benchmark,3,2019-12,h=1: p=1; h=3: p=12; h=6: p=1
+Atkeson-Ohanian,Benchmark,3,2019-12,
+UCSV,Benchmark,3,2019-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,3,2019-12,"order=(2, 1, 2)"
+SARIMA,Statistical,3,2019-12,"order=(1, 1, 0), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,3,2019-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,3,2019-12,"order=(1, 1, 0), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,3,2019-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,3,2019-12,h=3: {'alpha': 100.0}
+LASSO,ML,3,2019-12,h=3: {'alpha': 0.3}
+Random Forest,ML,3,2019-12,"h=3: {'max_depth': None, 'min_samples_leaf': 2, 'max_features': 0.33}"
+XGBoost,ML,3,2019-12,"h=3: {'max_depth': 1, 'learning_rate': 0.03, 'n_estimators': 100}"
+LSTM,ML,3,2019-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 6}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,3,2019-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,3,2020-12,
+Seasonal benchmark,Benchmark,3,2020-12,
+AR (direct),Benchmark,3,2020-12,h=1: p=1; h=3: p=12; h=6: p=1
+Atkeson-Ohanian,Benchmark,3,2020-12,
+UCSV,Benchmark,3,2020-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,3,2020-12,"order=(0, 1, 1)"
+SARIMA,Statistical,3,2020-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,3,2020-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,3,2020-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,3,2020-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,3,2020-12,h=3: {'alpha': 100.0}
+LASSO,ML,3,2020-12,h=3: {'alpha': 0.3}
+Random Forest,ML,3,2020-12,"h=3: {'max_depth': 6, 'min_samples_leaf': 5, 'max_features': 1.0}"
+XGBoost,ML,3,2020-12,"h=3: {'max_depth': 3, 'learning_rate': 0.03, 'n_estimators': 100}"
+LSTM,ML,3,2020-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 6}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,3,2020-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,3,2021-12,
+Seasonal benchmark,Benchmark,3,2021-12,
+AR (direct),Benchmark,3,2021-12,h=1: p=1; h=3: p=12; h=6: p=1
+Atkeson-Ohanian,Benchmark,3,2021-12,
+UCSV,Benchmark,3,2021-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,3,2021-12,"order=(2, 1, 0)"
+SARIMA,Statistical,3,2021-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,3,2021-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,3,2021-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,3,2021-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'iip_growth', 'repo_rate']"
+Ridge,ML,3,2021-12,h=3: {'alpha': 1000.0}
+LASSO,ML,3,2021-12,h=3: {'alpha': 0.3}
+Random Forest,ML,3,2021-12,"h=3: {'max_depth': 6, 'min_samples_leaf': 5, 'max_features': 1.0}"
+XGBoost,ML,3,2021-12,"h=3: {'max_depth': 2, 'learning_rate': 0.03, 'n_estimators': 100}"
+LSTM,ML,3,2021-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 6}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,3,2021-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,3,2022-12,
+Seasonal benchmark,Benchmark,3,2022-12,
+AR (direct),Benchmark,3,2022-12,h=1: p=1; h=3: p=12; h=6: p=1
+Atkeson-Ohanian,Benchmark,3,2022-12,
+UCSV,Benchmark,3,2022-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,3,2022-12,"order=(3, 1, 3)"
+SARIMA,Statistical,3,2022-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,3,2022-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,3,2022-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,3,2022-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,3,2022-12,h=3: {'alpha': 1000.0}
+LASSO,ML,3,2022-12,h=3: {'alpha': 0.3}
+Random Forest,ML,3,2022-12,"h=3: {'max_depth': 3, 'min_samples_leaf': 5, 'max_features': 1.0}"
+XGBoost,ML,3,2022-12,"h=3: {'max_depth': 2, 'learning_rate': 0.03, 'n_estimators': 100}"
+LSTM,ML,3,2022-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 6}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,3,2022-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,3,2023-12,
+Seasonal benchmark,Benchmark,3,2023-12,
+AR (direct),Benchmark,3,2023-12,h=1: p=1; h=3: p=12; h=6: p=1
+Atkeson-Ohanian,Benchmark,3,2023-12,
+UCSV,Benchmark,3,2023-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,3,2023-12,"order=(2, 1, 3)"
+SARIMA,Statistical,3,2023-12,"order=(2, 1, 0), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,3,2023-12,"order=(2, 0, 0), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,3,2023-12,"order=(2, 1, 0), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,3,2023-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,3,2023-12,h=3: {'alpha': 1000.0}
+LASSO,ML,3,2023-12,h=3: {'alpha': 0.3}
+Random Forest,ML,3,2023-12,"h=3: {'max_depth': None, 'min_samples_leaf': 2, 'max_features': 1.0}"
+XGBoost,ML,3,2023-12,"h=3: {'max_depth': 3, 'learning_rate': 0.1, 'n_estimators': 100}"
+LSTM,ML,3,2023-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 6}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,3,2023-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,3,2024-12,
+Seasonal benchmark,Benchmark,3,2024-12,
+AR (direct),Benchmark,3,2024-12,h=1: p=1; h=3: p=12; h=6: p=1
+Atkeson-Ohanian,Benchmark,3,2024-12,
+UCSV,Benchmark,3,2024-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,3,2024-12,"order=(2, 1, 0)"
+SARIMA,Statistical,3,2024-12,"order=(2, 1, 0), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,3,2024-12,"order=(2, 0, 0), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,3,2024-12,"order=(2, 1, 0), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,3,2024-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,3,2024-12,h=3: {'alpha': 100.0}
+LASSO,ML,3,2024-12,h=3: {'alpha': 0.3}
+Random Forest,ML,3,2024-12,"h=3: {'max_depth': 3, 'min_samples_leaf': 2, 'max_features': 1.0}"
+XGBoost,ML,3,2024-12,"h=3: {'max_depth': 2, 'learning_rate': 0.03, 'n_estimators': 100}"
+LSTM,ML,3,2024-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 6}; h=6: {'hidden': 16, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,3,2024-12,"SARIMA order=(1, 1, 2), seasonal=(1, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,6,2018-07,
+Seasonal benchmark,Benchmark,6,2018-07,
+AR (direct),Benchmark,6,2018-07,h=1: p=1; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,6,2018-07,
+UCSV,Benchmark,6,2018-07,"gamma=0.2, particles=2000"
+ARIMA,Statistical,6,2018-07,"order=(2, 1, 2)"
+SARIMA,Statistical,6,2018-07,"order=(0, 1, 1), seasonal=(0, 0, 1, 12)"
+MoM-SARIMA,Statistical,6,2018-07,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,6,2018-07,"order=(0, 1, 1), seasonal=(0, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,6,2018-07,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'repo_rate']"
+Ridge,ML,6,2018-07,h=6: {'alpha': 100.0}
+LASSO,ML,6,2018-07,h=6: {'alpha': 0.03}
+Random Forest,ML,6,2018-07,"h=6: {'max_depth': None, 'min_samples_leaf': 2, 'max_features': 0.33}"
+XGBoost,ML,6,2018-07,"h=6: {'max_depth': 1, 'learning_rate': 0.03, 'n_estimators': 300}"
+LSTM,ML,6,2018-07,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 32, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,6,2018-07,"SARIMA order=(0, 1, 1), seasonal=(0, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,6,2018-12,
+Seasonal benchmark,Benchmark,6,2018-12,
+AR (direct),Benchmark,6,2018-12,h=1: p=1; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,6,2018-12,
+UCSV,Benchmark,6,2018-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,6,2018-12,"order=(2, 1, 2)"
+SARIMA,Statistical,6,2018-12,"order=(1, 1, 2), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,6,2018-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,6,2018-12,"order=(1, 1, 2), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,6,2018-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'repo_rate']"
+Ridge,ML,6,2018-12,h=6: {'alpha': 100.0}
+LASSO,ML,6,2018-12,h=6: {'alpha': 0.1}
+Random Forest,ML,6,2018-12,"h=6: {'max_depth': 6, 'min_samples_leaf': 5, 'max_features': 0.33}"
+XGBoost,ML,6,2018-12,"h=6: {'max_depth': 1, 'learning_rate': 0.1, 'n_estimators': 300}"
+LSTM,ML,6,2018-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 32, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,6,2018-12,"SARIMA order=(0, 1, 1), seasonal=(0, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,6,2019-12,
+Seasonal benchmark,Benchmark,6,2019-12,
+AR (direct),Benchmark,6,2019-12,h=1: p=1; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,6,2019-12,
+UCSV,Benchmark,6,2019-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,6,2019-12,"order=(2, 1, 2)"
+SARIMA,Statistical,6,2019-12,"order=(1, 1, 0), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,6,2019-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,6,2019-12,"order=(1, 1, 0), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,6,2019-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,6,2019-12,h=6: {'alpha': 10.0}
+LASSO,ML,6,2019-12,h=6: {'alpha': 0.03}
+Random Forest,ML,6,2019-12,"h=6: {'max_depth': None, 'min_samples_leaf': 2, 'max_features': 0.33}"
+XGBoost,ML,6,2019-12,"h=6: {'max_depth': 1, 'learning_rate': 0.03, 'n_estimators': 100}"
+LSTM,ML,6,2019-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 32, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,6,2019-12,"SARIMA order=(0, 1, 1), seasonal=(0, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,6,2020-12,
+Seasonal benchmark,Benchmark,6,2020-12,
+AR (direct),Benchmark,6,2020-12,h=1: p=1; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,6,2020-12,
+UCSV,Benchmark,6,2020-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,6,2020-12,"order=(0, 1, 1)"
+SARIMA,Statistical,6,2020-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,6,2020-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,6,2020-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,6,2020-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,6,2020-12,h=6: {'alpha': 100.0}
+LASSO,ML,6,2020-12,h=6: {'alpha': 0.1}
+Random Forest,ML,6,2020-12,"h=6: {'max_depth': 6, 'min_samples_leaf': 2, 'max_features': 0.33}"
+XGBoost,ML,6,2020-12,"h=6: {'max_depth': 1, 'learning_rate': 0.1, 'n_estimators': 300}"
+LSTM,ML,6,2020-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 32, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,6,2020-12,"SARIMA order=(0, 1, 1), seasonal=(0, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,6,2021-12,
+Seasonal benchmark,Benchmark,6,2021-12,
+AR (direct),Benchmark,6,2021-12,h=1: p=1; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,6,2021-12,
+UCSV,Benchmark,6,2021-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,6,2021-12,"order=(2, 1, 0)"
+SARIMA,Statistical,6,2021-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,6,2021-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,6,2021-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,6,2021-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'iip_growth', 'repo_rate']"
+Ridge,ML,6,2021-12,h=6: {'alpha': 1000.0}
+LASSO,ML,6,2021-12,h=6: {'alpha': 0.3}
+Random Forest,ML,6,2021-12,"h=6: {'max_depth': None, 'min_samples_leaf': 2, 'max_features': 0.33}"
+XGBoost,ML,6,2021-12,"h=6: {'max_depth': 1, 'learning_rate': 0.1, 'n_estimators': 300}"
+LSTM,ML,6,2021-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 32, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,6,2021-12,"SARIMA order=(0, 1, 1), seasonal=(0, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,6,2022-12,
+Seasonal benchmark,Benchmark,6,2022-12,
+AR (direct),Benchmark,6,2022-12,h=1: p=1; h=3: p=1; h=6: p=1
+Atkeson-Ohanian,Benchmark,6,2022-12,
+UCSV,Benchmark,6,2022-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,6,2022-12,"order=(3, 1, 3)"
+SARIMA,Statistical,6,2022-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,6,2022-12,"order=(0, 0, 1), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,6,2022-12,"order=(0, 1, 1), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,6,2022-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,6,2022-12,h=6: {'alpha': 1000.0}
+LASSO,ML,6,2022-12,h=6: {'alpha': 0.3}
+Random Forest,ML,6,2022-12,"h=6: {'max_depth': 3, 'min_samples_leaf': 2, 'max_features': 0.33}"
+XGBoost,ML,6,2022-12,"h=6: {'max_depth': 1, 'learning_rate': 0.03, 'n_estimators': 100}"
+LSTM,ML,6,2022-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 32, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,6,2022-12,"SARIMA order=(0, 1, 1), seasonal=(0, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,6,2023-12,
+Seasonal benchmark,Benchmark,6,2023-12,
+AR (direct),Benchmark,6,2023-12,h=1: p=1; h=3: p=1; h=6: p=12
+Atkeson-Ohanian,Benchmark,6,2023-12,
+UCSV,Benchmark,6,2023-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,6,2023-12,"order=(2, 1, 3)"
+SARIMA,Statistical,6,2023-12,"order=(2, 1, 0), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,6,2023-12,"order=(2, 0, 0), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,6,2023-12,"order=(2, 1, 0), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,6,2023-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,6,2023-12,h=6: {'alpha': 1000.0}
+LASSO,ML,6,2023-12,h=6: {'alpha': 1.0}
+Random Forest,ML,6,2023-12,"h=6: {'max_depth': 6, 'min_samples_leaf': 2, 'max_features': 0.33}"
+XGBoost,ML,6,2023-12,"h=6: {'max_depth': 1, 'learning_rate': 0.1, 'n_estimators': 100}"
+LSTM,ML,6,2023-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 32, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,6,2023-12,"SARIMA order=(0, 1, 1), seasonal=(0, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"
+Random walk,Benchmark,6,2024-12,
+Seasonal benchmark,Benchmark,6,2024-12,
+AR (direct),Benchmark,6,2024-12,h=1: p=1; h=3: p=1; h=6: p=12
+Atkeson-Ohanian,Benchmark,6,2024-12,
+UCSV,Benchmark,6,2024-12,"gamma=0.2, particles=2000"
+ARIMA,Statistical,6,2024-12,"order=(2, 1, 0)"
+SARIMA,Statistical,6,2024-12,"order=(2, 1, 0), seasonal=(1, 0, 1, 12)"
+MoM-SARIMA,Statistical,6,2024-12,"order=(2, 0, 0), seasonal=(1, 0, 1, 12), constant"
+SARIMAX,Statistical,6,2024-12,"order=(2, 1, 0), seasonal=(1, 0, 1, 12), regressors lagged h months"
+VAR,Statistical,6,2024-12,"lags=1, differenced=['cpi_inflation', 'food_inflation', 'oil_yoy', 'inr_usd_yoy', 'repo_rate']"
+Ridge,ML,6,2024-12,h=6: {'alpha': 1000.0}
+LASSO,ML,6,2024-12,h=6: {'alpha': 1.0}
+Random Forest,ML,6,2024-12,"h=6: {'max_depth': 3, 'min_samples_leaf': 2, 'max_features': 0.33}"
+XGBoost,ML,6,2024-12,"h=6: {'max_depth': 1, 'learning_rate': 0.03, 'n_estimators': 100}"
+LSTM,ML,6,2024-12,"h=1: {'hidden': 16, 'window': 12}; h=3: {'hidden': 16, 'window': 12}; h=6: {'hidden': 32, 'window': 12}, seeds=3"
+Hybrid (SARIMA+XGB),Hybrid,6,2024-12,"SARIMA order=(0, 1, 1), seasonal=(0, 0, 1, 12); XGB on out-of-sample errors {'max_depth': 1, 'n_estimators': 100, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 3}"

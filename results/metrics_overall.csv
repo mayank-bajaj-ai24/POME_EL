@@ -1,0 +1,61 @@
+horizon,model,family,RMSE,MAE,n,rel_RMSE_RW,rel_RMSE_seasonal
+1,Seasonal benchmark,Benchmark,0.5865,0.4387,84.0,0.721,1.0
+1,MoM-SARIMA,Statistical,0.5986,0.4237,84.0,0.7358,1.0206
+1,SARIMA,Statistical,0.6017,0.4365,84.0,0.7396,1.0258
+1,SARIMA + ML mean (50/50),Combination,0.6139,0.4389,84.0,0.7546,1.0466
+1,LASSO,ML,0.6373,0.4623,84.0,0.7834,1.0866
+1,Hybrid (SARIMA+XGB),Hybrid,0.6405,0.4612,84.0,0.7873,1.0919
+1,Combination (trimmed mean),Combination,0.6455,0.4614,84.0,0.7935,1.1005
+1,Combination (median),Combination,0.6466,0.4634,84.0,0.7949,1.1024
+1,Combination (mean),Combination,0.6483,0.4659,84.0,0.797,1.1053
+1,SARIMAX,Statistical,0.6753,0.4887,84.0,0.8302,1.1514
+1,Random Forest,ML,0.6779,0.5035,84.0,0.8333,1.1557
+1,XGBoost,ML,0.6833,0.5054,84.0,0.84,1.165
+1,Ridge,ML,0.7173,0.523,84.0,0.8818,1.2229
+1,AR (direct),Benchmark,0.7899,0.5898,84.0,0.971,1.3467
+1,LSTM,ML,0.7972,0.6085,84.0,0.98,1.3592
+1,ARIMA,Statistical,0.8031,0.5957,84.0,0.9872,1.3692
+1,Random walk,Benchmark,0.8135,0.6122,84.0,1.0,1.3869
+1,UCSV,Benchmark,0.822,0.6232,84.0,1.0105,1.4014
+1,VAR,Statistical,0.8774,0.6459,84.0,1.0786,1.4959
+1,Atkeson-Ohanian,Benchmark,1.4537,1.1863,84.0,1.787,2.4785
+3,Seasonal benchmark,Benchmark,1.0265,0.8008,84.0,0.7526,1.0
+3,MoM-SARIMA,Statistical,1.1046,0.8643,84.0,0.8098,1.076
+3,LASSO,ML,1.119,0.8644,84.0,0.8204,1.0901
+3,SARIMA + ML mean (50/50),Combination,1.124,0.8904,84.0,0.824,1.0949
+3,Combination (mean),Combination,1.1404,0.8959,84.0,0.8361,1.111
+3,Combination (trimmed mean),Combination,1.1486,0.8975,84.0,0.8421,1.119
+3,Hybrid (SARIMA+XGB),Hybrid,1.1623,0.9197,84.0,0.8522,1.1323
+3,Combination (median),Combination,1.1701,0.918,84.0,0.8578,1.1398
+3,SARIMAX,Statistical,1.1763,0.9278,84.0,0.8624,1.1459
+3,SARIMA,Statistical,1.1845,0.9432,84.0,0.8684,1.1539
+3,XGBoost,ML,1.1899,0.9374,84.0,0.8723,1.1591
+3,Random Forest,ML,1.1958,0.9186,84.0,0.8767,1.1649
+3,AR (direct),Benchmark,1.2641,1.0701,84.0,0.9267,1.2314
+3,UCSV,Benchmark,1.3581,1.0881,84.0,0.9957,1.323
+3,Ridge,ML,1.3618,1.1212,84.0,0.9984,1.3266
+3,Random walk,Benchmark,1.364,1.091,84.0,1.0,1.3288
+3,ARIMA,Statistical,1.3851,1.1022,84.0,1.0155,1.3493
+3,LSTM,ML,1.4084,1.103,84.0,1.0326,1.3721
+3,VAR,Statistical,1.5185,1.2084,84.0,1.1133,1.4793
+3,Atkeson-Ohanian,Benchmark,1.7061,1.3945,84.0,1.2508,1.662
+6,Seasonal benchmark,Benchmark,1.3213,1.0018,84.0,0.7822,1.0
+6,MoM-SARIMA,Statistical,1.3804,1.0493,84.0,0.8172,1.0447
+6,Hybrid (SARIMA+XGB),Hybrid,1.3911,1.0925,84.0,0.8235,1.0528
+6,Combination (median),Combination,1.4596,1.1412,84.0,0.8641,1.1047
+6,SARIMA + ML mean (50/50),Combination,1.479,1.1597,84.0,0.8756,1.1194
+6,Combination (trimmed mean),Combination,1.4821,1.1647,84.0,0.8774,1.1217
+6,Combination (mean),Combination,1.5008,1.1869,84.0,0.8885,1.1359
+6,SARIMAX,Statistical,1.5235,1.1774,84.0,0.9019,1.153
+6,XGBoost,ML,1.5286,1.2588,84.0,0.9049,1.1569
+6,SARIMA,Statistical,1.555,1.1824,84.0,0.9205,1.1769
+6,Random Forest,ML,1.6394,1.3274,84.0,0.9705,1.2407
+6,Random walk,Benchmark,1.6892,1.3817,84.0,1.0,1.2785
+6,UCSV,Benchmark,1.6895,1.3832,84.0,1.0001,1.2786
+6,ARIMA,Statistical,1.7262,1.4299,84.0,1.0219,1.3065
+6,LSTM,ML,1.7592,1.3895,84.0,1.0414,1.3314
+6,AR (direct),Benchmark,1.8508,1.5123,84.0,1.0956,1.4007
+6,Atkeson-Ohanian,Benchmark,1.9302,1.5859,84.0,1.1427,1.4608
+6,Ridge,ML,1.9978,1.4745,84.0,1.1827,1.512
+6,LASSO,ML,2.0306,1.5282,84.0,1.2021,1.5368
+6,VAR,Statistical,2.1693,1.5883,84.0,1.2842,1.6418

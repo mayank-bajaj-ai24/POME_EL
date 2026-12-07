@@ -1,0 +1,61 @@
+horizon,model,mcs_pvalue,in_MCS_90,in_MCS_75
+1,Seasonal benchmark,1.0,True,True
+1,MoM-SARIMA,0.6566,True,True
+1,Hybrid (SARIMA+XGB),0.6266,True,True
+1,SARIMA,0.6266,True,True
+1,SARIMA + ML mean (50/50),0.6266,True,True
+1,Combination (mean),0.1864,True,False
+1,Combination (trimmed mean),0.1864,True,False
+1,LASSO,0.1864,True,False
+1,XGBoost,0.1864,True,False
+1,Combination (median),0.1678,True,False
+1,SARIMAX,0.1416,True,False
+1,LSTM,0.1052,True,False
+1,Random Forest,0.1052,True,False
+1,AR (direct),0.0624,False,False
+1,VAR,0.026,False,False
+1,ARIMA,0.015,False,False
+1,Atkeson-Ohanian,0.0078,False,False
+1,Random walk,0.0066,False,False
+1,Ridge,0.0046,False,False
+1,UCSV,0.0034,False,False
+3,Seasonal benchmark,1.0,True,True
+3,Combination (mean),0.2848,True,True
+3,Hybrid (SARIMA+XGB),0.2848,True,True
+3,LASSO,0.2848,True,True
+3,MoM-SARIMA,0.2848,True,True
+3,Random Forest,0.2848,True,True
+3,XGBoost,0.2848,True,True
+3,Combination (median),0.2818,True,True
+3,Combination (trimmed mean),0.2794,True,True
+3,SARIMA + ML mean (50/50),0.1824,True,False
+3,LSTM,0.1468,True,False
+3,AR (direct),0.08,False,False
+3,Atkeson-Ohanian,0.0724,False,False
+3,SARIMAX,0.0466,False,False
+3,VAR,0.0262,False,False
+3,Ridge,0.0124,False,False
+3,SARIMA,0.0074,False,False
+3,UCSV,0.0028,False,False
+3,Random walk,0.002,False,False
+3,ARIMA,0.0004,False,False
+6,Seasonal benchmark,1.0,True,True
+6,Hybrid (SARIMA+XGB),0.52,True,True
+6,MoM-SARIMA,0.52,True,True
+6,Ridge,0.3564,True,True
+6,LASSO,0.339,True,True
+6,LSTM,0.316,True,True
+6,VAR,0.316,True,True
+6,Combination (mean),0.306,True,True
+6,Combination (median),0.306,True,True
+6,Combination (trimmed mean),0.306,True,True
+6,XGBoost,0.1922,True,False
+6,SARIMA,0.1358,True,False
+6,SARIMA + ML mean (50/50),0.1308,True,False
+6,Atkeson-Ohanian,0.1198,True,False
+6,AR (direct),0.0956,False,False
+6,Random Forest,0.067,False,False
+6,SARIMAX,0.059,False,False
+6,UCSV,0.059,False,False
+6,Random walk,0.0528,False,False
+6,ARIMA,0.0218,False,False

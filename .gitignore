@@ -1,0 +1,46 @@
+# --- environment and caches ---
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- files that identify the authors (keep the public repo usable for double-anonymous review) ---
+paper/
+paper_journal_of_forecasting/
+docs/
+PROJECT_CONTEXT.md
+START_HERE.md
+CLAUDE.md
+AGENTS.md
+review_check/
+*.zip
+
+# --- run logs and LaTeX build files ---
+results/run_*.log
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.xdv
+
+# --- superseded v2 result files ---
+results/dm_tests.csv
+results/dm_holm.csv
+results/cw_tests.csv
+results/robustness_designs.csv
+results/robustness_regularized.csv
+results/forecasts_regularized.csv
+results/forecasts_rolling_window.csv
+results/forecasts_start2021.csv
+results/shap_importance_by_regime.csv
+results/figures/rmse_by_model.png
+results/figures/rmse_by_regime.png
+results/figures/shap_importance_random_forest.png
+results/figures/shap_importance_xgboost.png
+HANDOFF.md
+src/mcs.py
+src/designs.py

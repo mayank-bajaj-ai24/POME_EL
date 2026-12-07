@@ -1,0 +1,14 @@
+pandas>=2.2
+numpy>=2.0
+scipy>=1.13
+statsmodels>=0.15
+scikit-learn>=1.5
+xgboost>=2.1
+shap>=0.46
+matplotlib>=3.9
+requests>=2.32
+openpyxl>=3.1
+# CPU build of PyTorch (for the LSTM):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.3
+arch>=7.0

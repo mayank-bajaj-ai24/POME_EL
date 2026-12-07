@@ -1,0 +1,49 @@
+model,horizon,variable,label,share_%,n_refits
+XGBoost,1,base_effects,Base effects and seasonality,50.8529,28
+XGBoost,1,cpi_inflation,Past CPI inflation (YoY),10.6794,28
+XGBoost,1,cpi_mom,Recent month-on-month inflation,7.4545,28
+XGBoost,1,food_inflation,Food inflation,4.3518,28
+XGBoost,1,iip_growth,Industrial production,13.874,28
+XGBoost,1,inr_usd_yoy,INR/USD exchange rate,7.1067,28
+XGBoost,1,oil_yoy,Crude oil price,3.7015,28
+XGBoost,1,repo_rate,Repo rate,1.9792,28
+XGBoost,3,base_effects,Base effects and seasonality,50.9157,28
+XGBoost,3,cpi_inflation,Past CPI inflation (YoY),13.9191,28
+XGBoost,3,cpi_mom,Recent month-on-month inflation,5.5606,28
+XGBoost,3,food_inflation,Food inflation,3.5956,28
+XGBoost,3,iip_growth,Industrial production,12.1746,28
+XGBoost,3,inr_usd_yoy,INR/USD exchange rate,3.8664,28
+XGBoost,3,oil_yoy,Crude oil price,5.1002,28
+XGBoost,3,repo_rate,Repo rate,4.8679,28
+XGBoost,6,base_effects,Base effects and seasonality,30.012,28
+XGBoost,6,cpi_inflation,Past CPI inflation (YoY),29.0288,28
+XGBoost,6,cpi_mom,Recent month-on-month inflation,3.9084,28
+XGBoost,6,food_inflation,Food inflation,6.9872,28
+XGBoost,6,iip_growth,Industrial production,12.3602,28
+XGBoost,6,inr_usd_yoy,INR/USD exchange rate,2.5092,28
+XGBoost,6,oil_yoy,Crude oil price,7.2425,28
+XGBoost,6,repo_rate,Repo rate,7.9518,28
+Random Forest,1,base_effects,Base effects and seasonality,62.7948,28
+Random Forest,1,cpi_inflation,Past CPI inflation (YoY),8.1241,28
+Random Forest,1,cpi_mom,Recent month-on-month inflation,4.8134,28
+Random Forest,1,food_inflation,Food inflation,3.7668,28
+Random Forest,1,iip_growth,Industrial production,7.5566,28
+Random Forest,1,inr_usd_yoy,INR/USD exchange rate,7.2424,28
+Random Forest,1,oil_yoy,Crude oil price,4.4,28
+Random Forest,1,repo_rate,Repo rate,1.3019,28
+Random Forest,3,base_effects,Base effects and seasonality,47.8694,28
+Random Forest,3,cpi_inflation,Past CPI inflation (YoY),17.9663,28
+Random Forest,3,cpi_mom,Recent month-on-month inflation,6.9535,28
+Random Forest,3,food_inflation,Food inflation,4.932,28
+Random Forest,3,iip_growth,Industrial production,9.5351,28
+Random Forest,3,inr_usd_yoy,INR/USD exchange rate,4.6963,28
+Random Forest,3,oil_yoy,Crude oil price,5.5955,28
+Random Forest,3,repo_rate,Repo rate,2.452,28
+Random Forest,6,base_effects,Base effects and seasonality,18.3266,28
+Random Forest,6,cpi_inflation,Past CPI inflation (YoY),36.5652,28
+Random Forest,6,cpi_mom,Recent month-on-month inflation,5.4723,28
+Random Forest,6,food_inflation,Food inflation,11.2701,28
+Random Forest,6,iip_growth,Industrial production,12.4522,28
+Random Forest,6,inr_usd_yoy,INR/USD exchange rate,5.9453,28
+Random Forest,6,oil_yoy,Crude oil price,5.6705,28
+Random Forest,6,repo_rate,Repo rate,4.2977,28

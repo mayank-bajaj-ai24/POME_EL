@@ -1,0 +1,361 @@
+scheme,regime,horizon,model,family,RMSE,MAE,n
+band,Inside 2-6% band,1,MoM-SARIMA,Statistical,0.428,0.3061,50.0
+band,Inside 2-6% band,1,SARIMA,Statistical,0.4359,0.3318,50.0
+band,Inside 2-6% band,1,Seasonal benchmark,Benchmark,0.4433,0.345,50.0
+band,Inside 2-6% band,1,SARIMAX,Statistical,0.4569,0.3499,50.0
+band,Inside 2-6% band,1,SARIMA + ML mean (50/50),Combination,0.4672,0.3435,50.0
+band,Inside 2-6% band,1,Hybrid (SARIMA+XGB),Hybrid,0.4801,0.3556,50.0
+band,Inside 2-6% band,1,Combination (trimmed mean),Combination,0.5044,0.37,50.0
+band,Inside 2-6% band,1,Combination (median),Combination,0.5085,0.3666,50.0
+band,Inside 2-6% band,1,Combination (mean),Combination,0.5093,0.3741,50.0
+band,Inside 2-6% band,1,LASSO,ML,0.514,0.3862,50.0
+band,Inside 2-6% band,1,Random Forest,ML,0.5558,0.4239,50.0
+band,Inside 2-6% band,1,Ridge,ML,0.5827,0.4309,50.0
+band,Inside 2-6% band,1,XGBoost,ML,0.595,0.4484,50.0
+band,Inside 2-6% band,1,AR (direct),Benchmark,0.6727,0.52,50.0
+band,Inside 2-6% band,1,ARIMA,Statistical,0.6766,0.5062,50.0
+band,Inside 2-6% band,1,LSTM,ML,0.7244,0.5646,50.0
+band,Inside 2-6% band,1,Random walk,Benchmark,0.7637,0.5769,50.0
+band,Inside 2-6% band,1,VAR,Statistical,0.7691,0.5499,50.0
+band,Inside 2-6% band,1,UCSV,Benchmark,0.7721,0.5934,50.0
+band,Inside 2-6% band,1,Atkeson-Ohanian,Benchmark,1.2315,1.0258,50.0
+band,Inside 2-6% band,3,Seasonal benchmark,Benchmark,0.8976,0.6884,50.0
+band,Inside 2-6% band,3,LASSO,ML,0.9806,0.757,50.0
+band,Inside 2-6% band,3,SARIMA + ML mean (50/50),Combination,1.0453,0.8354,50.0
+band,Inside 2-6% band,3,MoM-SARIMA,Statistical,1.0588,0.7919,50.0
+band,Inside 2-6% band,3,Combination (mean),Combination,1.0674,0.8248,50.0
+band,Inside 2-6% band,3,Combination (trimmed mean),Combination,1.0792,0.8249,50.0
+band,Inside 2-6% band,3,SARIMAX,Statistical,1.104,0.8529,50.0
+band,Inside 2-6% band,3,SARIMA,Statistical,1.1046,0.8645,50.0
+band,Inside 2-6% band,3,Random Forest,ML,1.1059,0.8123,50.0
+band,Inside 2-6% band,3,Combination (median),Combination,1.1074,0.8416,50.0
+band,Inside 2-6% band,3,XGBoost,ML,1.1084,0.8496,50.0
+band,Inside 2-6% band,3,Hybrid (SARIMA+XGB),Hybrid,1.1114,0.8599,50.0
+band,Inside 2-6% band,3,AR (direct),Benchmark,1.1968,1.0291,50.0
+band,Inside 2-6% band,3,Ridge,ML,1.2802,1.0295,50.0
+band,Inside 2-6% band,3,LSTM,ML,1.282,1.0154,50.0
+band,Inside 2-6% band,3,UCSV,Benchmark,1.3296,1.0836,50.0
+band,Inside 2-6% band,3,ARIMA,Statistical,1.34,1.0956,50.0
+band,Inside 2-6% band,3,Random walk,Benchmark,1.3404,1.092,50.0
+band,Inside 2-6% band,3,Atkeson-Ohanian,Benchmark,1.3835,1.1594,50.0
+band,Inside 2-6% band,3,VAR,Statistical,1.5149,1.223,50.0
+band,Inside 2-6% band,6,Hybrid (SARIMA+XGB),Hybrid,1.0747,0.8539,50.0
+band,Inside 2-6% band,6,Seasonal benchmark,Benchmark,1.0916,0.7556,50.0
+band,Inside 2-6% band,6,Combination (median),Combination,1.2073,0.9026,50.0
+band,Inside 2-6% band,6,Random Forest,ML,1.2074,0.9585,50.0
+band,Inside 2-6% band,6,XGBoost,ML,1.228,0.9785,50.0
+band,Inside 2-6% band,6,MoM-SARIMA,Statistical,1.2282,0.8502,50.0
+band,Inside 2-6% band,6,SARIMA + ML mean (50/50),Combination,1.2327,0.9197,50.0
+band,Inside 2-6% band,6,Combination (trimmed mean),Combination,1.2711,0.9587,50.0
+band,Inside 2-6% band,6,Combination (mean),Combination,1.3042,0.9894,50.0
+band,Inside 2-6% band,6,SARIMA,Statistical,1.3047,0.9496,50.0
+band,Inside 2-6% band,6,SARIMAX,Statistical,1.4025,1.031,50.0
+band,Inside 2-6% band,6,Atkeson-Ohanian,Benchmark,1.4598,1.2483,50.0
+band,Inside 2-6% band,6,ARIMA,Statistical,1.5151,1.275,50.0
+band,Inside 2-6% band,6,UCSV,Benchmark,1.517,1.2782,50.0
+band,Inside 2-6% band,6,Random walk,Benchmark,1.5279,1.2849,50.0
+band,Inside 2-6% band,6,AR (direct),Benchmark,1.6235,1.3944,50.0
+band,Inside 2-6% band,6,VAR,Statistical,1.6493,1.3751,50.0
+band,Inside 2-6% band,6,LSTM,ML,1.7112,1.2947,50.0
+band,Inside 2-6% band,6,Ridge,ML,2.1134,1.4515,50.0
+band,Inside 2-6% band,6,LASSO,ML,2.168,1.4898,50.0
+band,Outside band,1,Seasonal benchmark,Benchmark,0.7489,0.5765,34.0
+band,Outside band,1,SARIMA + ML mean (50/50),Combination,0.781,0.5791,34.0
+band,Outside band,1,LASSO,ML,0.7842,0.5742,34.0
+band,Outside band,1,SARIMA,Statistical,0.7842,0.5905,34.0
+band,Outside band,1,MoM-SARIMA,Statistical,0.7848,0.5965,34.0
+band,Outside band,1,XGBoost,ML,0.7956,0.5893,34.0
+band,Outside band,1,Combination (median),Combination,0.8079,0.6057,34.0
+band,Outside band,1,Combination (trimmed mean),Combination,0.8095,0.596,34.0
+band,Outside band,1,Combination (mean),Combination,0.8106,0.6009,34.0
+band,Outside band,1,Hybrid (SARIMA+XGB),Hybrid,0.8212,0.6166,34.0
+band,Outside band,1,Random Forest,ML,0.8252,0.6206,34.0
+band,Outside band,1,Ridge,ML,0.8785,0.6584,34.0
+band,Outside band,1,Random walk,Benchmark,0.8816,0.6641,34.0
+band,Outside band,1,UCSV,Benchmark,0.8904,0.6671,34.0
+band,Outside band,1,LSTM,ML,0.8936,0.673,34.0
+band,Outside band,1,SARIMAX,Statistical,0.9054,0.6929,34.0
+band,Outside band,1,AR (direct),Benchmark,0.936,0.6925,34.0
+band,Outside band,1,ARIMA,Statistical,0.9594,0.7272,34.0
+band,Outside band,1,VAR,Statistical,1.0159,0.7872,34.0
+band,Outside band,1,Atkeson-Ohanian,Benchmark,1.7294,1.4223,34.0
+band,Outside band,3,MoM-SARIMA,Statistical,1.1685,0.9707,34.0
+band,Outside band,3,Seasonal benchmark,Benchmark,1.1911,0.966,34.0
+band,Outside band,3,SARIMA + ML mean (50/50),Combination,1.2306,0.9713,34.0
+band,Outside band,3,Hybrid (SARIMA+XGB),Hybrid,1.2335,1.0076,34.0
+band,Outside band,3,Combination (mean),Combination,1.2401,1.0006,34.0
+band,Outside band,3,Combination (trimmed mean),Combination,1.2438,1.0044,34.0
+band,Outside band,3,Combination (median),Combination,1.2565,1.0304,34.0
+band,Outside band,3,SARIMAX,Statistical,1.2751,1.0381,34.0
+band,Outside band,3,SARIMA,Statistical,1.293,1.0589,34.0
+band,Outside band,3,LASSO,ML,1.296,1.0223,34.0
+band,Outside band,3,XGBoost,ML,1.3004,1.0664,34.0
+band,Outside band,3,Random Forest,ML,1.317,1.075,34.0
+band,Outside band,3,AR (direct),Benchmark,1.3569,1.1305,34.0
+band,Outside band,3,Random walk,Benchmark,1.398,1.0895,34.0
+band,Outside band,3,UCSV,Benchmark,1.3988,1.0948,34.0
+band,Outside band,3,ARIMA,Statistical,1.4489,1.112,34.0
+band,Outside band,3,Ridge,ML,1.4735,1.2559,34.0
+band,Outside band,3,VAR,Statistical,1.5238,1.187,34.0
+band,Outside band,3,LSTM,ML,1.5761,1.2319,34.0
+band,Outside band,3,Atkeson-Ohanian,Benchmark,2.092,1.7403,34.0
+band,Outside band,6,MoM-SARIMA,Statistical,1.5778,1.342,34.0
+band,Outside band,6,Seasonal benchmark,Benchmark,1.6003,1.3638,34.0
+band,Outside band,6,SARIMAX,Statistical,1.6857,1.3926,34.0
+band,Outside band,6,Combination (trimmed mean),Combination,1.7466,1.4675,34.0
+band,Outside band,6,Combination (mean),Combination,1.7503,1.4773,34.0
+band,Outside band,6,Hybrid (SARIMA+XGB),Hybrid,1.7556,1.4433,34.0
+band,Outside band,6,Combination (median),Combination,1.7664,1.4922,34.0
+band,Outside band,6,SARIMA + ML mean (50/50),Combination,1.7804,1.5126,34.0
+band,Outside band,6,LASSO,ML,1.8098,1.5846,34.0
+band,Outside band,6,Ridge,ML,1.8145,1.5083,34.0
+band,Outside band,6,LSTM,ML,1.8275,1.529,34.0
+band,Outside band,6,SARIMA,Statistical,1.863,1.5247,34.0
+band,Outside band,6,XGBoost,ML,1.8855,1.6711,34.0
+band,Outside band,6,Random walk,Benchmark,1.9018,1.524,34.0
+band,Outside band,6,UCSV,Benchmark,1.9151,1.5375,34.0
+band,Outside band,6,ARIMA,Statistical,1.9965,1.6576,34.0
+band,Outside band,6,Random Forest,ML,2.1204,1.8698,34.0
+band,Outside band,6,AR (direct),Benchmark,2.1416,1.6856,34.0
+band,Outside band,6,Atkeson-Ohanian,Benchmark,2.4639,2.0823,34.0
+band,Outside band,6,VAR,Statistical,2.7615,1.9018,34.0
+episodes,Other months,1,MoM-SARIMA,Statistical,0.4512,0.3263,45.0
+episodes,Other months,1,Seasonal benchmark,Benchmark,0.4924,0.3675,45.0
+episodes,Other months,1,SARIMA + ML mean (50/50),Combination,0.496,0.3646,45.0
+episodes,Other months,1,SARIMA,Statistical,0.4962,0.3685,45.0
+episodes,Other months,1,SARIMAX,Statistical,0.4998,0.3738,45.0
+episodes,Other months,1,Combination (trimmed mean),Combination,0.5059,0.3821,45.0
+episodes,Other months,1,Combination (mean),Combination,0.508,0.3851,45.0
+episodes,Other months,1,LASSO,ML,0.5198,0.3853,45.0
+episodes,Other months,1,Combination (median),Combination,0.5242,0.3878,45.0
+episodes,Other months,1,Random Forest,ML,0.5324,0.407,45.0
+episodes,Other months,1,XGBoost,ML,0.5418,0.4053,45.0
+episodes,Other months,1,Hybrid (SARIMA+XGB),Hybrid,0.5443,0.3993,45.0
+episodes,Other months,1,Ridge,ML,0.6006,0.4311,45.0
+episodes,Other months,1,AR (direct),Benchmark,0.6235,0.4835,45.0
+episodes,Other months,1,ARIMA,Statistical,0.6408,0.4947,45.0
+episodes,Other months,1,VAR,Statistical,0.66,0.5051,45.0
+episodes,Other months,1,LSTM,ML,0.6756,0.5291,45.0
+episodes,Other months,1,Random walk,Benchmark,0.6928,0.5311,45.0
+episodes,Other months,1,UCSV,Benchmark,0.7107,0.5531,45.0
+episodes,Other months,1,Atkeson-Ohanian,Benchmark,1.625,1.2796,45.0
+episodes,Other months,3,MoM-SARIMA,Statistical,0.9767,0.7481,45.0
+episodes,Other months,3,Seasonal benchmark,Benchmark,1.0117,0.7584,45.0
+episodes,Other months,3,SARIMAX,Statistical,1.0428,0.8328,45.0
+episodes,Other months,3,LASSO,ML,1.056,0.8029,45.0
+episodes,Other months,3,Combination (median),Combination,1.0675,0.8337,45.0
+episodes,Other months,3,Combination (trimmed mean),Combination,1.0726,0.837,45.0
+episodes,Other months,3,Combination (mean),Combination,1.0747,0.8414,45.0
+episodes,Other months,3,SARIMA + ML mean (50/50),Combination,1.0848,0.8657,45.0
+episodes,Other months,3,Random Forest,ML,1.0947,0.8191,45.0
+episodes,Other months,3,XGBoost,ML,1.0974,0.8492,45.0
+episodes,Other months,3,SARIMA,Statistical,1.1378,0.8949,45.0
+episodes,Other months,3,Hybrid (SARIMA+XGB),Hybrid,1.1413,0.9186,45.0
+episodes,Other months,3,Ridge,ML,1.2282,0.9827,45.0
+episodes,Other months,3,VAR,Statistical,1.2612,1.0186,45.0
+episodes,Other months,3,AR (direct),Benchmark,1.282,1.0882,45.0
+episodes,Other months,3,ARIMA,Statistical,1.2919,1.0194,45.0
+episodes,Other months,3,Random walk,Benchmark,1.3263,1.0596,45.0
+episodes,Other months,3,UCSV,Benchmark,1.331,1.0633,45.0
+episodes,Other months,3,LSTM,ML,1.3482,1.0614,45.0
+episodes,Other months,3,Atkeson-Ohanian,Benchmark,1.8923,1.4874,45.0
+episodes,Other months,6,Hybrid (SARIMA+XGB),Hybrid,1.3678,1.0375,45.0
+episodes,Other months,6,LASSO,ML,1.441,1.1117,45.0
+episodes,Other months,6,Seasonal benchmark,Benchmark,1.4491,1.0511,45.0
+episodes,Other months,6,MoM-SARIMA,Statistical,1.5188,1.1114,45.0
+episodes,Other months,6,Combination (median),Combination,1.5305,1.1537,45.0
+episodes,Other months,6,XGBoost,ML,1.5411,1.2366,45.0
+episodes,Other months,6,Combination (trimmed mean),Combination,1.5478,1.1683,45.0
+episodes,Other months,6,Combination (mean),Combination,1.5545,1.1724,45.0
+episodes,Other months,6,SARIMA + ML mean (50/50),Combination,1.562,1.1481,45.0
+episodes,Other months,6,Ridge,ML,1.5791,1.2587,45.0
+episodes,Other months,6,Random Forest,ML,1.6107,1.2823,45.0
+episodes,Other months,6,SARIMAX,Statistical,1.6473,1.2071,45.0
+episodes,Other months,6,LSTM,ML,1.6875,1.3963,45.0
+episodes,Other months,6,SARIMA,Statistical,1.7194,1.2469,45.0
+episodes,Other months,6,UCSV,Benchmark,1.8558,1.5236,45.0
+episodes,Other months,6,Random walk,Benchmark,1.8574,1.5235,45.0
+episodes,Other months,6,ARIMA,Statistical,1.8834,1.5447,45.0
+episodes,Other months,6,VAR,Statistical,1.9206,1.5556,45.0
+episodes,Other months,6,Atkeson-Ohanian,Benchmark,2.0491,1.6491,45.0
+episodes,Other months,6,AR (direct),Benchmark,2.0616,1.6962,45.0
+episodes,Volatile episodes,1,Seasonal benchmark,Benchmark,0.6792,0.5208,39.0
+episodes,Volatile episodes,1,SARIMA,Statistical,0.704,0.515,39.0
+episodes,Volatile episodes,1,SARIMA + ML mean (50/50),Combination,0.7265,0.5247,39.0
+episodes,Volatile episodes,1,MoM-SARIMA,Statistical,0.7328,0.5361,39.0
+episodes,Volatile episodes,1,Hybrid (SARIMA+XGB),Hybrid,0.736,0.5327,39.0
+episodes,Volatile episodes,1,LASSO,ML,0.7504,0.5512,39.0
+episodes,Volatile episodes,1,Combination (median),Combination,0.7639,0.5506,39.0
+episodes,Volatile episodes,1,Combination (trimmed mean),Combination,0.7759,0.5529,39.0
+episodes,Volatile episodes,1,Combination (mean),Combination,0.7795,0.5592,39.0
+episodes,Volatile episodes,1,Random Forest,ML,0.814,0.6149,39.0
+episodes,Volatile episodes,1,XGBoost,ML,0.8167,0.621,39.0
+episodes,Volatile episodes,1,Ridge,ML,0.8319,0.6291,39.0
+episodes,Volatile episodes,1,SARIMAX,Statistical,0.8331,0.6213,39.0
+episodes,Volatile episodes,1,LSTM,ML,0.9178,0.7001,39.0
+episodes,Volatile episodes,1,Random walk,Benchmark,0.9335,0.7057,39.0
+episodes,Volatile episodes,1,UCSV,Benchmark,0.9341,0.7042,39.0
+episodes,Volatile episodes,1,AR (direct),Benchmark,0.9462,0.7124,39.0
+episodes,Volatile episodes,1,ARIMA,Statistical,0.9567,0.7121,39.0
+episodes,Volatile episodes,1,VAR,Statistical,1.0749,0.8084,39.0
+episodes,Volatile episodes,1,Atkeson-Ohanian,Benchmark,1.2267,1.0787,39.0
+episodes,Volatile episodes,3,Seasonal benchmark,Benchmark,1.0434,0.8497,39.0
+episodes,Volatile episodes,3,SARIMA + ML mean (50/50),Combination,1.1676,0.9188,39.0
+episodes,Volatile episodes,3,Hybrid (SARIMA+XGB),Hybrid,1.1862,0.9209,39.0
+episodes,Volatile episodes,3,LASSO,ML,1.1876,0.9354,39.0
+episodes,Volatile episodes,3,Combination (mean),Combination,1.2118,0.9589,39.0
+episodes,Volatile episodes,3,Combination (trimmed mean),Combination,1.2305,0.9674,39.0
+episodes,Volatile episodes,3,MoM-SARIMA,Statistical,1.2357,0.9984,39.0
+episodes,Volatile episodes,3,SARIMA,Statistical,1.2362,0.9988,39.0
+episodes,Volatile episodes,3,AR (direct),Benchmark,1.2431,1.0493,39.0
+episodes,Volatile episodes,3,Combination (median),Combination,1.2782,1.0153,39.0
+episodes,Volatile episodes,3,XGBoost,ML,1.2883,1.0391,39.0
+episodes,Volatile episodes,3,Random Forest,ML,1.3028,1.0335,39.0
+episodes,Volatile episodes,3,SARIMAX,Statistical,1.3135,1.0375,39.0
+episodes,Volatile episodes,3,UCSV,Benchmark,1.3887,1.1168,39.0
+episodes,Volatile episodes,3,Random walk,Benchmark,1.4062,1.1272,39.0
+episodes,Volatile episodes,3,Atkeson-Ohanian,Benchmark,1.4621,1.2873,39.0
+episodes,Volatile episodes,3,LSTM,ML,1.4749,1.151,39.0
+episodes,Volatile episodes,3,ARIMA,Statistical,1.4854,1.1978,39.0
+episodes,Volatile episodes,3,Ridge,ML,1.5012,1.2809,39.0
+episodes,Volatile episodes,3,VAR,Statistical,1.7695,1.4275,39.0
+episodes,Volatile episodes,6,Seasonal benchmark,Benchmark,1.1564,0.945,39.0
+episodes,Volatile episodes,6,MoM-SARIMA,Statistical,1.2011,0.9776,39.0
+episodes,Volatile episodes,6,SARIMA,Statistical,1.3405,1.1079,39.0
+episodes,Volatile episodes,6,SARIMAX,Statistical,1.3668,1.143,39.0
+episodes,Volatile episodes,6,Combination (median),Combination,1.3732,1.1269,39.0
+episodes,Volatile episodes,6,SARIMA + ML mean (50/50),Combination,1.3771,1.1731,39.0
+episodes,Volatile episodes,6,Combination (trimmed mean),Combination,1.4024,1.1604,39.0
+episodes,Volatile episodes,6,Hybrid (SARIMA+XGB),Hybrid,1.4174,1.1559,39.0
+episodes,Volatile episodes,6,Combination (mean),Combination,1.4363,1.2036,39.0
+episodes,Volatile episodes,6,Random walk,Benchmark,1.4715,1.218,39.0
+episodes,Volatile episodes,6,UCSV,Benchmark,1.4743,1.2212,39.0
+episodes,Volatile episodes,6,XGBoost,ML,1.514,1.2844,39.0
+episodes,Volatile episodes,6,ARIMA,Statistical,1.5249,1.2975,39.0
+episodes,Volatile episodes,6,AR (direct),Benchmark,1.5728,1.3,39.0
+episodes,Volatile episodes,6,Random Forest,ML,1.6718,1.3793,39.0
+episodes,Volatile episodes,6,Atkeson-Ohanian,Benchmark,1.7831,1.5129,39.0
+episodes,Volatile episodes,6,LSTM,ML,1.8384,1.3816,39.0
+episodes,Volatile episodes,6,Ridge,ML,2.3915,1.7235,39.0
+episodes,Volatile episodes,6,VAR,Statistical,2.4248,1.6261,39.0
+episodes,Volatile episodes,6,LASSO,ML,2.5467,2.0087,39.0
+volatility,High volatility,1,Seasonal benchmark,Benchmark,0.6172,0.4668,42.0
+volatility,High volatility,1,Hybrid (SARIMA+XGB),Hybrid,0.6442,0.4653,42.0
+volatility,High volatility,1,SARIMA,Statistical,0.6493,0.4722,42.0
+volatility,High volatility,1,SARIMA + ML mean (50/50),Combination,0.6687,0.4716,42.0
+volatility,High volatility,1,MoM-SARIMA,Statistical,0.6766,0.4841,42.0
+volatility,High volatility,1,LASSO,ML,0.6865,0.4853,42.0
+volatility,High volatility,1,Combination (median),Combination,0.7012,0.489,42.0
+volatility,High volatility,1,Combination (trimmed mean),Combination,0.7121,0.4985,42.0
+volatility,High volatility,1,Combination (mean),Combination,0.7161,0.506,42.0
+volatility,High volatility,1,XGBoost,ML,0.7384,0.5378,42.0
+volatility,High volatility,1,Random Forest,ML,0.7529,0.5585,42.0
+volatility,High volatility,1,Ridge,ML,0.7569,0.5463,42.0
+volatility,High volatility,1,SARIMAX,Statistical,0.7721,0.5735,42.0
+volatility,High volatility,1,LSTM,ML,0.8563,0.636,42.0
+volatility,High volatility,1,Random walk,Benchmark,0.866,0.6161,42.0
+volatility,High volatility,1,UCSV,Benchmark,0.8714,0.6255,42.0
+volatility,High volatility,1,ARIMA,Statistical,0.8848,0.6351,42.0
+volatility,High volatility,1,AR (direct),Benchmark,0.9152,0.6953,42.0
+volatility,High volatility,1,VAR,Statistical,0.993,0.7053,42.0
+volatility,High volatility,1,Atkeson-Ohanian,Benchmark,1.1126,0.9383,42.0
+volatility,High volatility,3,Seasonal benchmark,Benchmark,1.0636,0.8601,42.0
+volatility,High volatility,3,Hybrid (SARIMA+XGB),Hybrid,1.1512,0.9117,42.0
+volatility,High volatility,3,SARIMA + ML mean (50/50),Combination,1.1941,0.96,42.0
+volatility,High volatility,3,LASSO,ML,1.2066,0.9653,42.0
+volatility,High volatility,3,Combination (mean),Combination,1.222,0.9737,42.0
+volatility,High volatility,3,MoM-SARIMA,Statistical,1.2343,1.0032,42.0
+volatility,High volatility,3,Combination (trimmed mean),Combination,1.2411,0.9842,42.0
+volatility,High volatility,3,SARIMA,Statistical,1.2504,1.0157,42.0
+volatility,High volatility,3,Combination (median),Combination,1.2834,1.0299,42.0
+volatility,High volatility,3,Atkeson-Ohanian,Benchmark,1.2959,1.1147,42.0
+volatility,High volatility,3,SARIMAX,Statistical,1.2998,1.0314,42.0
+volatility,High volatility,3,AR (direct),Benchmark,1.3005,1.0794,42.0
+volatility,High volatility,3,Random Forest,ML,1.3006,1.0227,42.0
+volatility,High volatility,3,XGBoost,ML,1.3072,1.0545,42.0
+volatility,High volatility,3,UCSV,Benchmark,1.3845,1.1172,42.0
+volatility,High volatility,3,Random walk,Benchmark,1.3968,1.1285,42.0
+volatility,High volatility,3,ARIMA,Statistical,1.4415,1.1657,42.0
+volatility,High volatility,3,LSTM,ML,1.467,1.1391,42.0
+volatility,High volatility,3,Ridge,ML,1.4927,1.264,42.0
+volatility,High volatility,3,VAR,Statistical,1.7152,1.3814,42.0
+volatility,High volatility,6,Seasonal benchmark,Benchmark,1.2316,0.9111,42.0
+volatility,High volatility,6,Hybrid (SARIMA+XGB),Hybrid,1.3298,1.0569,42.0
+volatility,High volatility,6,SARIMA + ML mean (50/50),Combination,1.4125,1.1152,42.0
+volatility,High volatility,6,Combination (median),Combination,1.4194,1.1076,42.0
+volatility,High volatility,6,MoM-SARIMA,Statistical,1.4423,1.0609,42.0
+volatility,High volatility,6,Combination (trimmed mean),Combination,1.451,1.1315,42.0
+volatility,High volatility,6,AR (direct),Benchmark,1.4552,1.2143,42.0
+volatility,High volatility,6,XGBoost,ML,1.4557,1.2262,42.0
+volatility,High volatility,6,UCSV,Benchmark,1.4676,1.1597,42.0
+volatility,High volatility,6,SARIMA,Statistical,1.4694,1.1237,42.0
+volatility,High volatility,6,Combination (mean),Combination,1.4858,1.1728,42.0
+volatility,High volatility,6,Random walk,Benchmark,1.4909,1.1753,42.0
+volatility,High volatility,6,Random Forest,ML,1.5152,1.2526,42.0
+volatility,High volatility,6,Atkeson-Ohanian,Benchmark,1.5193,1.2928,42.0
+volatility,High volatility,6,ARIMA,Statistical,1.5567,1.2705,42.0
+volatility,High volatility,6,SARIMAX,Statistical,1.6009,1.2277,42.0
+volatility,High volatility,6,LSTM,ML,1.8305,1.3592,42.0
+volatility,High volatility,6,Ridge,ML,2.3563,1.6684,42.0
+volatility,High volatility,6,VAR,Statistical,2.4581,1.721,42.0
+volatility,High volatility,6,LASSO,ML,2.4986,1.901,42.0
+volatility,Low volatility,1,MoM-SARIMA,Statistical,0.5087,0.3632,42.0
+volatility,Low volatility,1,SARIMA,Statistical,0.5499,0.4009,42.0
+volatility,Low volatility,1,SARIMA + ML mean (50/50),Combination,0.5536,0.4062,42.0
+volatility,Low volatility,1,Seasonal benchmark,Benchmark,0.5542,0.4106,42.0
+volatility,Low volatility,1,SARIMAX,Statistical,0.5621,0.404,42.0
+volatility,Low volatility,1,Combination (trimmed mean),Combination,0.5712,0.4244,42.0
+volatility,Low volatility,1,Combination (mean),Combination,0.5726,0.4259,42.0
+volatility,Low volatility,1,LASSO,ML,0.584,0.4394,42.0
+volatility,Low volatility,1,Combination (median),Combination,0.587,0.4378,42.0
+volatility,Low volatility,1,Random Forest,ML,0.5934,0.4485,42.0
+volatility,Low volatility,1,XGBoost,ML,0.6234,0.4731,42.0
+volatility,Low volatility,1,Hybrid (SARIMA+XGB),Hybrid,0.6367,0.4572,42.0
+volatility,Low volatility,1,AR (direct),Benchmark,0.6405,0.4843,42.0
+volatility,Low volatility,1,Ridge,ML,0.6754,0.4997,42.0
+volatility,Low volatility,1,ARIMA,Statistical,0.7121,0.5562,42.0
+volatility,Low volatility,1,LSTM,ML,0.7335,0.581,42.0
+volatility,Low volatility,1,VAR,Statistical,0.744,0.5866,42.0
+volatility,Low volatility,1,Random walk,Benchmark,0.7573,0.6082,42.0
+volatility,Low volatility,1,UCSV,Benchmark,0.7694,0.6209,42.0
+volatility,Low volatility,1,Atkeson-Ohanian,Benchmark,1.7288,1.4343,42.0
+volatility,Low volatility,3,MoM-SARIMA,Statistical,0.9574,0.7254,42.0
+volatility,Low volatility,3,Seasonal benchmark,Benchmark,0.988,0.7414,42.0
+volatility,Low volatility,3,LASSO,ML,1.024,0.7635,42.0
+volatility,Low volatility,3,SARIMAX,Statistical,1.0382,0.8243,42.0
+volatility,Low volatility,3,Combination (median),Combination,1.0445,0.8062,42.0
+volatility,Low volatility,3,Combination (trimmed mean),Combination,1.048,0.8109,42.0
+volatility,Low volatility,3,SARIMA + ML mean (50/50),Combination,1.0492,0.8207,42.0
+volatility,Low volatility,3,Combination (mean),Combination,1.0526,0.8182,42.0
+volatility,Low volatility,3,XGBoost,ML,1.0596,0.8203,42.0
+volatility,Low volatility,3,Random Forest,ML,1.0809,0.8145,42.0
+volatility,Low volatility,3,SARIMA,Statistical,1.1147,0.8707,42.0
+volatility,Low volatility,3,Hybrid (SARIMA+XGB),Hybrid,1.1734,0.9276,42.0
+volatility,Low volatility,3,Ridge,ML,1.2168,0.9784,42.0
+volatility,Low volatility,3,AR (direct),Benchmark,1.2266,1.0608,42.0
+volatility,Low volatility,3,VAR,Statistical,1.2922,1.0354,42.0
+volatility,Low volatility,3,ARIMA,Statistical,1.3264,1.0388,42.0
+volatility,Low volatility,3,Random walk,Benchmark,1.3303,1.0535,42.0
+volatility,Low volatility,3,UCSV,Benchmark,1.3311,1.0591,42.0
+volatility,Low volatility,3,LSTM,ML,1.3474,1.067,42.0
+volatility,Low volatility,3,Atkeson-Ohanian,Benchmark,2.0352,1.6744,42.0
+volatility,Low volatility,6,MoM-SARIMA,Statistical,1.3156,1.0376,42.0
+volatility,Low volatility,6,Seasonal benchmark,Benchmark,1.4053,1.0925,42.0
+volatility,Low volatility,6,LASSO,ML,1.4156,1.1554,42.0
+volatility,Low volatility,6,SARIMAX,Statistical,1.442,1.1271,42.0
+volatility,Low volatility,6,Hybrid (SARIMA+XGB),Hybrid,1.4497,1.1281,42.0
+volatility,Low volatility,6,Combination (median),Combination,1.4987,1.1749,42.0
+volatility,Low volatility,6,Combination (trimmed mean),Combination,1.5125,1.1978,42.0
+volatility,Low volatility,6,Combination (mean),Combination,1.5157,1.2009,42.0
+volatility,Low volatility,6,SARIMA + ML mean (50/50),Combination,1.5427,1.2042,42.0
+volatility,Low volatility,6,Ridge,ML,1.559,1.2806,42.0
+volatility,Low volatility,6,XGBoost,ML,1.5982,1.2914,42.0
+volatility,Low volatility,6,SARIMA,Statistical,1.6362,1.2411,42.0
+volatility,Low volatility,6,LSTM,ML,1.6848,1.4198,42.0
+volatility,Low volatility,6,Random Forest,ML,1.7547,1.4022,42.0
+volatility,Low volatility,6,VAR,Statistical,1.8356,1.4556,42.0
+volatility,Low volatility,6,Random walk,Benchmark,1.8666,1.5881,42.0
+volatility,Low volatility,6,ARIMA,Statistical,1.8805,1.5893,42.0
+volatility,Low volatility,6,UCSV,Benchmark,1.8854,1.6066,42.0
+volatility,Low volatility,6,AR (direct),Benchmark,2.1756,1.8102,42.0
+volatility,Low volatility,6,Atkeson-Ohanian,Benchmark,2.2678,1.8789,42.0

@@ -1,0 +1,8 @@
+variable,adf_stat,p_value,lags,crit_5pct,stationary_at_5pct,kpss_stat,kpss_p_value,kpss_stationary_at_5pct
+cpi_inflation,-2.265,0.1835,14,-2.883,False,0.306,0.1,True
+cpi_mom,-9.135,0.0,6,-2.882,True,0.081,0.1,True
+food_inflation,-2.374,0.1493,14,-2.883,False,0.164,0.1,True
+oil_yoy,-2.527,0.109,13,-2.883,False,0.177,0.1,True
+inr_usd_yoy,-2.73,0.0689,12,-2.883,False,0.107,0.1,True
+iip_growth,-7.61,0.0,0,-2.881,True,0.061,0.1,True
+repo_rate,-1.639,0.463,3,-2.881,False,0.742,0.01,False

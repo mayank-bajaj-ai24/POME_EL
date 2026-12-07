@@ -1,0 +1,49 @@
+check,model,horizon,n,RMSE,rel_RMSE_seasonal,DM_vs_seasonal,p_vs_seasonal,model_base,variant
+ablation,LASSO [A],1,84,0.894,1.5242,4.9676,0.0,LASSO,A
+ablation,LASSO [B],1,84,0.7117,1.2133,3.254,0.0016,LASSO,B
+ablation,LASSO [C],1,84,0.6373,1.0866,1.9209,0.0582,LASSO,C
+ablation,LASSO [D],1,84,0.8204,1.3987,3.4906,0.0008,LASSO,D
+ablation,LASSO [A],3,84,1.8531,1.8052,2.8533,0.0055,LASSO,A
+ablation,LASSO [B],3,84,1.6655,1.6225,3.3675,0.0012,LASSO,B
+ablation,LASSO [C],3,84,1.119,1.0901,1.6587,0.101,LASSO,C
+ablation,LASSO [D],3,84,1.4007,1.3646,2.9778,0.0038,LASSO,D
+ablation,LASSO [A],6,84,2.1941,1.6605,2.5664,0.0121,LASSO,A
+ablation,LASSO [B],6,84,2.2086,1.6715,2.0405,0.0445,LASSO,B
+ablation,LASSO [C],6,84,2.0306,1.5368,1.4951,0.1387,LASSO,C
+ablation,LASSO [D],6,84,1.8452,1.3965,1.9623,0.0531,LASSO,D
+ablation,Random Forest [A],1,84,0.8841,1.5072,4.0324,0.0001,Random Forest,A
+ablation,Random Forest [B],1,84,0.8451,1.4408,3.7205,0.0004,Random Forest,B
+ablation,Random Forest [C],1,84,0.6779,1.1557,2.592,0.0113,Random Forest,C
+ablation,Random Forest [D],1,84,0.8171,1.3931,3.4669,0.0008,Random Forest,D
+ablation,Random Forest [A],3,84,1.6248,1.5829,2.6516,0.0096,Random Forest,A
+ablation,Random Forest [B],3,84,1.6217,1.5798,2.7563,0.0072,Random Forest,B
+ablation,Random Forest [C],3,84,1.1958,1.1649,1.8049,0.0747,Random Forest,C
+ablation,Random Forest [D],3,84,1.448,1.4106,3.2608,0.0016,Random Forest,D
+ablation,Random Forest [A],6,84,1.7493,1.3239,1.9368,0.0562,Random Forest,A
+ablation,Random Forest [B],6,84,1.7449,1.3206,1.9717,0.052,Random Forest,B
+ablation,Random Forest [C],6,84,1.6394,1.2407,2.5096,0.014,Random Forest,C
+ablation,Random Forest [D],6,84,1.7129,1.2964,2.5013,0.0143,Random Forest,D
+ablation,Ridge [A],1,84,1.0907,1.8596,5.1358,0.0,Ridge,A
+ablation,Ridge [B],1,84,0.9376,1.5984,3.9007,0.0002,Ridge,B
+ablation,Ridge [C],1,84,0.7173,1.2229,2.7324,0.0077,Ridge,C
+ablation,Ridge [D],1,84,0.8035,1.3699,3.1237,0.0025,Ridge,D
+ablation,Ridge [A],3,84,1.7359,1.691,2.9905,0.0037,Ridge,A
+ablation,Ridge [B],3,84,1.7383,1.6934,3.0001,0.0036,Ridge,B
+ablation,Ridge [C],3,84,1.3618,1.3266,3.2655,0.0016,Ridge,C
+ablation,Ridge [D],3,84,1.3818,1.346,2.7871,0.0066,Ridge,D
+ablation,Ridge [A],6,84,2.2649,1.7142,2.0112,0.0476,Ridge,A
+ablation,Ridge [B],6,84,2.2687,1.717,1.9348,0.0564,Ridge,B
+ablation,Ridge [C],6,84,1.9978,1.512,1.1919,0.2367,Ridge,C
+ablation,Ridge [D],6,84,1.983,1.5008,1.2534,0.2136,Ridge,D
+ablation,XGBoost [A],1,84,0.9056,1.544,4.5188,0.0,XGBoost,A
+ablation,XGBoost [B],1,84,0.748,1.2753,3.0423,0.0031,XGBoost,B
+ablation,XGBoost [C],1,84,0.6833,1.165,2.1636,0.0334,XGBoost,C
+ablation,XGBoost [D],1,84,0.8311,1.417,3.8265,0.0003,XGBoost,D
+ablation,XGBoost [A],3,84,1.6153,1.5735,2.9679,0.0039,XGBoost,A
+ablation,XGBoost [B],3,84,1.6112,1.5696,2.889,0.0049,XGBoost,B
+ablation,XGBoost [C],3,84,1.1899,1.1591,1.7025,0.0924,XGBoost,C
+ablation,XGBoost [D],3,84,1.3865,1.3507,3.1599,0.0022,XGBoost,D
+ablation,XGBoost [A],6,84,1.7735,1.3422,2.089,0.0398,XGBoost,A
+ablation,XGBoost [B],6,84,1.7499,1.3244,2.1079,0.0381,XGBoost,B
+ablation,XGBoost [C],6,84,1.5286,1.1569,2.0,0.0488,XGBoost,C
+ablation,XGBoost [D],6,84,1.7134,1.2967,1.7849,0.0779,XGBoost,D
